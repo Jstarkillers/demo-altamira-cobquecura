@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cabañas Altamira · Cobquecura</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--arena:#efe6d6;--roca:#2b2722;--musgo:#56704a;--ola:#1f5a5a;--sol:#d98a3d}
+*{box-sizing:border-box;margin:0}body{font-family:Outfit,sans-serif;background:var(--arena);color:var(--roca);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,serif}a{color:inherit}
+nav{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:1rem 6vw;z-index:9;color:#fff;background:linear-gradient(#0007,#0000)}
+nav b{font-family:Fraunces;font-size:1.3rem}nav a.btn{padding:.5rem 1rem}
+.hero{min-height:92vh;display:grid;place-items:end start;padding:0 6vw 12vh;color:#fff;position:relative;overflow:hidden;
+background:linear-gradient(180deg,#d98a3d 0%,#b8644a 35%,#1f5a5a 70%,#123b3b 100%)}
+.hero svg{position:absolute;bottom:0;left:0;width:100%;height:55%}
+.hero div{position:relative;max-width:640px}.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1}
+.hero p{font-size:1.2rem;margin:1rem 0 2rem;opacity:.9}
+.btn{display:inline-block;background:var(--sol);color:#fff;text-decoration:none;padding:.9rem 1.6rem;border-radius:40px;font-weight:500}
+.btn.o{background:transparent;border:1px solid #fff;margin-left:.5rem}
+section{padding:6rem 6vw}.k{color:var(--sol);text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}
+h2{font-size:clamp(2rem,4vw,3rem);margin:.4rem 0 2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #0001}
+.card .img{height:190px;background:linear-gradient(135deg,var(--musgo),var(--ola));display:grid;place-items:center;color:#fff8;font-family:Fraunces;font-size:3rem}
+.card div.t{padding:1.4rem}.card ul{padding-left:1.1rem;font-size:.95rem}.precio{font-family:Fraunces;font-size:1.5rem;color:var(--ola);margin-top:.6rem}
+.dark{background:var(--roca);color:var(--arena)}.dark .card{background:#3a352f;color:var(--arena)}
+.lugar{border-left:3px solid var(--sol);padding-left:1rem}
+form{display:grid;gap:.8rem;max-width:520px}input,select{padding:.8rem;border-radius:10px;border:1px solid #ccc;font:inherit}
+footer{padding:2rem 6vw;font-size:.85rem;background:#1a1714;color:#aaa}
+.wa{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;border-radius:50%;width:58px;height:58px;display:grid;place-items:center;font-size:1.6rem;text-decoration:none;box-shadow:0 6px 20px #0004}
+.demo{background:var(--sol);color:#fff;text-align:center;font-size:.8rem;padding:.3rem}
+</style></head><body>
+<nav><b>Altamira</b><a class="btn" href="#reservar">Reservar</a></nav>
+<header class="hero">
+<svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path fill="#123b3b" d="M0 220 C200 160 360 260 560 200 S900 120 1100 190 1440 160 1440 160V400H0Z"/><path fill="#2b2722" d="M0 300 L120 240 220 280 300 210 420 290 520 260 600 320 0 400Z"/><path fill="#0d2b2b" d="M0 330 C300 290 600 360 900 320 S1300 290 1440 320V400H0Z"/></svg>
+<div><p class="k">Cobquecura · Región de Ñuble</p><h1>Cabañas Altamira</h1><p>Descanso frente al mar, entre la lobería y la Piedra de la Iglesia. Turismo y naturaleza en la costa de Ñuble.</p>
+<a class="btn" href="#reservar">Consultar disponibilidad</a><a class="btn o" href="#cabanas">Ver cabañas</a></div></header>
+<section id="cabanas"><p class="k">Alojamiento</p><h2>Nuestras cabañas</h2><div class="grid">
+<div class="card"><div class="img">2–4</div><div class="t"><h3>Cabaña Familiar</h3><ul><li>2 dormitorios</li><li>Cocina equipada</li><li>Terraza y quincho</li></ul><p class="precio">Desde $—/noche</p></div></div>
+<div class="card"><div class="img">5–6</div><div class="t"><h3>Cabaña Grande</h3><ul><li>3 dormitorios</li><li>Estacionamiento</li><li>Ideal grupos</li></ul><p class="precio">Desde $—/noche</p></div></div>
+<div class="card"><div class="img">2</div><div class="t"><h3>Cabaña Pareja</h3><ul><li>Cama matrimonial</li><li>Vista y tranquilidad</li><li>Wi‑Fi</li></ul><p class="precio">Desde $—/noche</p></div></div>
+</div><p style="margin-top:1rem;font-size:.85rem;opacity:.7">* Fotos, capacidades y tarifas reales se cargan con la información de Altamira.</p></section>
+<section class="dark"><p class="k">Qué hacer</p><h2>Cobquecura a tu alrededor</h2><div class="grid">
+<div class="lugar"><h3>Lobería</h3><p>Colonia de lobos marinos, a minutos de la cabaña.</p></div>
+<div class="lugar"><h3>Piedra de la Iglesia</h3><p>Monumento natural y atardeceres inolvidables.</p></div>
+<div class="lugar"><h3>Surf y playas</h3><p>Olas reconocidas de la costa de Ñuble.</p></div>
+<div class="lugar"><h3>Pueblo patrimonial</h3><p>Casas de adobe y pirca, zona típica.</p></div></div></section>
+<section id="reservar"><p class="k">Reservas</p><h2>Consulta tus fechas</h2>
+<form onsubmit="event.preventDefault();const f=new FormData(this);location.href='https://wa.me/56985492540?text='+encodeURIComponent('Hola, quiero reservar en Cabañas Altamira: '+f.get('c')+', llegada '+f.get('i')+', salida '+f.get('o')+', '+f.get('p')+' personas')">
+<select name="c"><option>Cabaña Familiar</option><option>Cabaña Grande</option><option>Cabaña Pareja</option></select>
+<label>Llegada<input type="date" name="i" required></label><label>Salida<input type="date" name="o" required></label>
+<input type="number" name="p" min="1" placeholder="Personas" required><button class="btn" style="border:0;cursor:pointer">Enviar por WhatsApp</button></form></section>
+<footer>Cabañas Altamira · Cobquecura, Ñuble · <a href="https://www.facebook.com/Turismoynaturalez">Facebook</a><br>Demo de propuesta por Jesús Rojas · Tercer Plano</footer>
+<a class="wa" href="https://wa.me/56985492540" aria-label="WhatsApp">✆</a>
+</body></html>
